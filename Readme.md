@@ -29,7 +29,7 @@ Los contenidos originales de este sitio (textos, actividades e imágenes de elab
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-image]][cc-by-nc-sa]
 
-Puede copiar, redistribuir y adaptar el material para fines no comerciales, siempre que reconozca la autoría, indique si ha realizado cambios y distribuya sus obras derivadas bajo la misma licencia. El texto completo está en el archivo [`LICENSE`](LICENSE).
+Puede copiar, redistribuir y adaptar el material para fines no comerciales, siempre que reconozca la autoría, indique si ha realizado cambios y distribuya sus obras derivadas bajo la misma licencia. El texto completo está en el archivo [`License`](License).
 
 ### Excepciones
 
