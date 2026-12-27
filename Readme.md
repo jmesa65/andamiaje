@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689918.svg)](https://doi.org/10.5281/zenodo.25689918)
 
-REA para diseñar SdAs fundamentadas didáctica y con asistencia de IA
+REA para diseñar SdAs fundamentadas didácticamente y con asistencia de IA
 
 🌐 **Sitio web:** https://jmesa65.github.io/andamiaje/
 
