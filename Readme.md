@@ -24,6 +24,7 @@ Este repositorio contiene la versión exportada como sitio web de un recurso edu
 6. **Presentamos y sacamos conclusiones** (fase 6.ª: concluir)
 
 Incluye además una página de créditos. Se utilizó en la jornada *Transformar el aula: metodologías activas y evaluación al servicio del aprendizaje* (IES Cartima, Málaga, 13 y 27 de abril de 2026).
+
 ## Licencia
 
 Los contenidos originales de este sitio (textos, actividades e imágenes de elaboración propia) son obra de **Joaquín Mesa** y están bajo licencia
