@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689918.svg)](https://doi.org/10.5281/zenodo.25689918)
 
-REA para diseñar SdAs fundamentadas didácticamente y con asistencia de IA
+Recurso educativo abierto (REA) de formación del profesorado para diseñar situaciones de aprendizaje fundamentadas didácticamente y con asistencia de IA.
 
 🌐 **Sitio web:** https://jmesa65.github.io/andamiaje/
 
@@ -23,7 +23,18 @@ Este repositorio contiene la versión exportada como sitio web de un recurso edu
 5. **Elabora tu propuesta** (fase 5.ª: aplicar)
 6. **Presentamos y sacamos conclusiones** (fase 6.ª: concluir)
 
-Incluye además una página de créditos. Se utilizó en la jornada *Transformar el aula: metodologías activas y evaluación al servicio del aprendizaje* (IES Cartima, Málaga, 13 y 27 de abril de 2026).
+Incluye además una página de créditos.
+
+## Usos
+
+El material es reutilizable y puede emplearse de dos maneras:
+
+- **Como base para sesiones formativas.** Quien forme a docentes puede adaptarlo para preparar charlas o talleres propios, respetando su licencia.
+- **Como curso.** Cualquier docente puede recorrerlo para poner en práctica estos principios pedagógicos en sus propios diseños didácticos, con ayuda de IA.
+
+## Origen y primer uso
+
+El recurso se desarrolló en abril de 2026 y se empleó en dos sesiones formativas interactivas con el profesorado del IES Cartima (Málaga), el 13 y el 27 de abril de 2026. En ellas los participantes practicaron lo que se les mostraba.
 
 ## Licencia
 
