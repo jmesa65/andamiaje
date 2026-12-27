@@ -26,7 +26,19 @@ La licencia anterior **no** se aplica a:
 - Los archivos de la plataforma eXeLearning incluidos en la exportación (scripts, hojas de estilo y estilos), que conservan sus licencias originales. eXeLearning se distribuye bajo AGPL-3.0.
 - Las bibliotecas, fuentes e iconos de terceros, que conservan sus propias licencias y autorías.
 - Las imágenes, audios, vídeos o textos de otras personas, que se atribuyen en cada caso con su autoría y licencia.
+  
+ ### Informe ODITE 2026
 
+El archivo `ODITE-2026-dig-v2_compressed.pdf`, incrustado en el sitio, no es obra de Joaquín Mesa y **no está bajo la licencia CC BY-NC-SA 4.0** de este recurso.
+
+- **Obra:** *INFORME ODITE 2026. Claves para una nueva educación. Tendencias, retos y propuestas en la era de la IA*. Barcelona, abril de 2026.
+- **Dirección de la publicación:** Juan Miguel Muñoz, Neus Lorenzo, Xavier Suñé, Miquel Àngel Prats y Camino López. Obra colectiva de numerosos autores y autoras, cuya relación figura en la portada del informe. Diseño y maquetación: Vanesa Diestre.
+- **Edición digital:** Observatorio de Innovación Educativa y Cultura Digital (ODITE), <https://ciberespiral.org/es/odite>. © 2026 Informe ODITE 2026.
+- **Identificadores:** ISBN digital 978-84-9881-674-7; depósito legal AL-452-2026.
+- **Licencia:** [Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). La portada del propio archivo recoge este aviso. Según indica el informe, las ilustraciones acreditadas de forma expresa quedan fuera de esa licencia y pueden tener condiciones propias.
+- **Cambios:** se ha reducido el tamaño del archivo PDF para facilitar su inserción en la web. No se ha modificado su contenido.
+- Su inclusión no implica respaldo de los autores ni de ODITE a este recurso.
+  
 ## Cómo citar
 
 Joaquín Mesa, 2026. *Andamiaje*. https://github.com/jmesa65/andamiaje/. Licencia CC BY-NC-SA 4.0.
