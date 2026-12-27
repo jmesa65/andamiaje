@@ -1,0 +1,33 @@
+{
+  "title": "Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo",
+  "upload_type": "lesson",
+  "publication_date": "2026-04-27",
+  "description": "REA para diseñar situaciones de aprendizaje fundamentadas didácticamente y con asistencia de IA, aplicando ABP, andamiaje, evaluación formativa y formadora, y metacognición. Seis fases: planteamiento, actividades previas, tarea inicial, estructurar, elabora tu propuesta, y presentamos y sacamos conclusiones. Creado con eXeLearning. Utilizado en el IES Cartima (Málaga) los días 13 y 27 de abril de 2026.",
+  "creators": [
+    {
+      "name": "Mesa Sánchez, Joaquín",
+      "affiliation": "Instituto Provincial de Educación Permanente (Andalucía)",
+      "orcid": "0009-0004-7836-3503"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-nc-sa-4.0",
+  "language": "spa",
+  "keywords": [
+    "recurso educativo abierto",
+    "andamiaje",
+    "ABP",
+    "metacognición",
+    "evaluación formativa",
+    "inteligencia artificial",
+    "formación del profesorado",
+    "eXeLearning"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jmesa65.github.io/andamiaje/",
+      "relation": "isAlternateIdentifier",
+      "scheme": "url"
+    }
+  ]
+}
