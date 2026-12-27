@@ -11,7 +11,7 @@ Recurso educativo abierto (REA) de formación del profesorado para diseñar situ
 Este repositorio contiene la versión exportada como sitio web de un recurso educativo creado con [eXeLearning](http://exelearning.net/), el editor libre y de fuente abierta diseñado para crear recursos educativos.
 
 - `index.html` y carpetas asociadas: sitio web exportado.
-  
+
 ## Contenidos del curso
 
 *Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo* es un recurso educativo abierto (REA) de formación del profesorado. Ayuda a diseñar situaciones de aprendizaje con principios didácticos explícitos (aprendizaje basado en proyectos, andamiaje, feedback efectivo, evaluación formativa, evaluación formadora y metacognición), con el apoyo de herramientas de inteligencia artificial.
@@ -54,7 +54,7 @@ La licencia anterior **no** se aplica a:
 - Los archivos de la plataforma eXeLearning incluidos en la exportación (scripts, hojas de estilo y estilos), que conservan sus licencias originales. eXeLearning se distribuye bajo AGPL-3.0.
 - Las bibliotecas, fuentes e iconos de terceros, que conservan sus propias licencias y autorías.
 - Las imágenes, audios, vídeos o textos de otras personas, que se atribuyen en cada caso con su autoría y licencia.
-  
+
 ### Informe ODITE 2026
 
 El archivo `ODITE-2026-dig-v2_compressed.pdf`, incrustado en el sitio, no es obra de Joaquín Mesa y **no está bajo la licencia CC BY-NC-SA 4.0** de este recurso.
@@ -66,7 +66,7 @@ El archivo `ODITE-2026-dig-v2_compressed.pdf`, incrustado en el sitio, no es obr
 - **Licencia:** [Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). La portada del propio archivo recoge este aviso. Según indica el informe, las ilustraciones acreditadas de forma expresa quedan fuera de esa licencia y pueden tener condiciones propias.
 - **Cambios:** se ha reducido el tamaño del archivo PDF para facilitar su inserción en la web. No se ha modificado su contenido.
 - Su inclusión no implica respaldo de los autores ni de ODITE a este recurso.
-  
+
 ## Cómo citar
 
 Mesa Sánchez, J. (2026). *Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo* [Recurso educativo abierto]. Zenodo. https://doi.org/10.5281/zenodo.25689918. Licencia CC BY-NC-SA 4.0.
@@ -77,4 +77,3 @@ Mesa Sánchez, J. (2026). *Diseñar experiencias de aprendizaje: del ABP al anda
 
 [cc-by-nc-sa]: https://creativecommons.org/licenses/by-nc-sa/4.0/
 [cc-by-nc-sa-image]: https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png
-
