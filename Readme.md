@@ -55,7 +55,7 @@ La licencia anterior **no** se aplica a:
 - Las bibliotecas, fuentes e iconos de terceros, que conservan sus propias licencias y autorías.
 - Las imágenes, audios, vídeos o textos de otras personas, que se atribuyen en cada caso con su autoría y licencia.
   
- ### Informe ODITE 2026
+### Informe ODITE 2026
 
 El archivo `ODITE-2026-dig-v2_compressed.pdf`, incrustado en el sitio, no es obra de Joaquín Mesa y **no está bajo la licencia CC BY-NC-SA 4.0** de este recurso.
 
