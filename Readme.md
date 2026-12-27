@@ -9,7 +9,19 @@ REA para diseñar SdA fundamentadas didáctica y con asistencia de IA
 Este repositorio contiene la versión exportada como sitio web de un recurso educativo creado con [eXeLearning](http://exelearning.net/), el editor libre y de fuente abierta diseñado para crear recursos educativos.
 
 - `index.html` y carpetas asociadas: sitio web exportado.
+  
+## Contenidos del curso
 
+*Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo* es un recurso educativo abierto (REA) de formación del profesorado. Ayuda a diseñar situaciones de aprendizaje con principios didácticos explícitos (aprendizaje basado en proyectos, andamiaje, evaluación formativa, evaluación formadora y metacognición), con el apoyo de herramientas de inteligencia artificial. Se estructura en las fases propias de un REA:
+
+1. **Planteamiento** (fase 1.ª: motivación)
+2. **Actividades previas** (fase 2.ª: activación)
+3. **Tarea inicial** (fase 3.ª: exploración)
+4. **Estructurar** (fase 4.ª: estructuración)
+5. **Elabora tu propuesta** (fase 5.ª: aplicar)
+6. **Presentamos y sacamos conclusiones** (fase 6.ª: concluir)
+
+Incluye además una página de créditos. Se utilizó en la jornada *Transformar el aula: metodologías activas y evaluación al servicio del aprendizaje* (IES Cartima, Málaga, 13 y 27 de abril de 2026).
 ## Licencia
 
 Los contenidos originales de este sitio (textos, actividades e imágenes de elaboración propia) son obra de **Joaquín Mesa** y están bajo licencia
