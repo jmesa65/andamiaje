@@ -2,7 +2,7 @@
 
 REA para diseñar SdA fundamentadas didáctica y con asistencia de IA
 
-🌐 **Sitio web:** https://github.com/jmesa65/andamiaje/
+🌐 **Sitio web:** https://jmesa65.github.io/andamiaje/
 
 ## Contenido del repositorio
 
