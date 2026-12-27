@@ -53,7 +53,7 @@ El archivo `ODITE-2026-dig-v2_compressed.pdf`, incrustado en el sitio, no es obr
   
 ## Cómo citar
 
-Joaquín Mesa, 2026. *Andamiaje*. https://github.com/jmesa65/andamiaje/. Licencia CC BY-NC-SA 4.0.
+Mesa Sánchez, J. (2026). *Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo* [Recurso educativo abierto]. https://jmesa65.github.io/andamiaje/. Licencia CC BY-NC-SA 4.0.
 
 ## Contacto
 
