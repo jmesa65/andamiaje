@@ -14,7 +14,9 @@ Este repositorio contiene la versión exportada como sitio web de un recurso edu
   
 ## Contenidos del curso
 
-*Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo* es un recurso educativo abierto (REA) de formación del profesorado. Ayuda a diseñar situaciones de aprendizaje con principios didácticos explícitos (aprendizaje basado en proyectos, andamiaje, evaluación formativa, evaluación formadora y metacognición), con el apoyo de herramientas de inteligencia artificial. Se estructura en las fases propias de un REA:
+*Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo* es un recurso educativo abierto (REA) de formación del profesorado. Ayuda a diseñar situaciones de aprendizaje con principios didácticos explícitos (aprendizaje basado en proyectos, andamiaje, feedback efectivo, evaluación formativa, evaluación formadora y metacognición), con el apoyo de herramientas de inteligencia artificial.
+
+Se estructura en las fases propias de un REA:
 
 1. **Planteamiento** (fase 1.ª: motivación)
 2. **Actividades previas** (fase 2.ª: activación)
