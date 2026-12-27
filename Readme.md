@@ -1,4 +1,4 @@
-# Andamiaje metacognitivo
+# Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo
 
 REA para diseñar SdA fundamentadas didáctica y con asistencia de IA
 
