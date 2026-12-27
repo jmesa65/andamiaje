@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Si utilizas este recurso, cítalo como se indica."
 title: "Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo"
-abstract: "REA para diseñar situaciones de aprendizaje fundamentadas didácticamente y con asistencia de IA, aplicando ABP, andamiaje, evaluación formativa y formadora, y metacognición."
+abstract: "REA de formación del profesorado para diseñar situaciones de aprendizaje fundamentadas didácticamente y con asistencia de IA, aplicando ABP, andamiaje, feedback efectivo, evaluación formativa y formadora, y metacognición. Reutilizable como base para sesiones formativas o como curso."
 authors:
   - family-names: "Mesa Sánchez"
     given-names: "Joaquín"
@@ -16,6 +16,7 @@ keywords:
   - recurso educativo abierto
   - andamiaje
   - ABP
+  - feedback efectivo
   - metacognición
   - evaluación formativa
   - inteligencia artificial
