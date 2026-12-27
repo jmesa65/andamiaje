@@ -1,5 +1,6 @@
 # Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo
 
+
 REA para diseñar SdA fundamentadas didáctica y con asistencia de IA
 
 🌐 **Sitio web:** https://jmesa65.github.io/andamiaje/
@@ -53,7 +54,7 @@ El archivo `ODITE-2026-dig-v2_compressed.pdf`, incrustado en el sitio, no es obr
   
 ## Cómo citar
 
-Mesa Sánchez, J. (2026). *Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo* [Recurso educativo abierto]. https://jmesa65.github.io/andamiaje/. Licencia CC BY-NC-SA 4.0.
+Mesa Sánchez, J. (2026). *Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo* [Recurso educativo abierto]. Zenodo. https://doi.org/10.5281/zenodo.25689918. Licencia CC BY-NC-SA 4.0.
 
 ## Contacto
 
