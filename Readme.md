@@ -1,5 +1,6 @@
 # Diseñar experiencias de aprendizaje: del ABP al andamiaje metacognitivo
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689918.svg)](https://doi.org/10.5281/zenodo.25689918)
 
 REA para diseñar SdA fundamentadas didáctica y con asistencia de IA
 
